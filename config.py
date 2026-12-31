@@ -75,6 +75,10 @@ ASSET_CLASSES = {
         {"name": "Take-Two Interactive", "ticker": "TTWO", "ccy": "USD", "type": "price"},
         {"name": "Anthropic",     "ticker": "ANT",       "ccy": "USD", "type": "price",
          "note": "Anthropic, PBC (Nasdaq)"},
+        # LU1190417599; the Paris listing, because Yahoo has no price history for
+        # the Stuttgart one (LU1190417599.SG), so no 1d/YTD change either
+        {"name": "Lyxor Smart Overnight", "ticker": "CSH2.PA", "ccy": "EUR", "type": "price",
+         "note": "Overnight Return UCITS ETF, now Amundi (Paris)"},
     ],
     # Central-bank policy rates (investing.com/central-banks/, 12h cache)
     # plus interest rate swaps from investing.com's IRS instruments.
